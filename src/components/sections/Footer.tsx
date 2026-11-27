@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Heart, Dribbble, Linkedin, Mail, Palette, Sparkles } from 'lucide-react'
+import { Heart, Dribbble, Linkedin, Github, Mail, Palette, Sparkles } from 'lucide-react'
 import { personalInfo, navLinks } from '@/lib/data'
 
 export default function Footer() {
@@ -51,6 +51,7 @@ export default function Footer() {
                 {[
                   { icon: Dribbble, href: personalInfo.behance, label: 'Behance' },
                   { icon: Linkedin, href: personalInfo.linkedin, label: 'LinkedIn' },
+                  { icon: Github, href: personalInfo.github, label: 'GitHub' },
                   { icon: Mail, href: `mailto:${personalInfo.email}`, label: 'Email' },
                 ].map((social) => (
                   <motion.a

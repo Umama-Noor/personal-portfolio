@@ -36,5 +36,6 @@ export interface PersonalInfo {
   phone: string
   behance: string
   linkedin: string
+  github: string
   summary: string
 }

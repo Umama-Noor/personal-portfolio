@@ -8,6 +8,7 @@ export const personalInfo: PersonalInfo = {
   phone: '+92 342 9631035',
   behance: 'https://behance.net/umamanoor',
   linkedin: 'https://linkedin.com/in/umama-noor',
+  github: 'https://github.com/Umama-Noor',
   summary:
     "UI/UX Designer with 3+ years of experience crafting user-friendly websites and apps across Metaverse, agriculture, real estate, healthcare, and telecommunications. I turn complex ideas into intuitive, delightful experiences using Figma, Adobe XD, and a deep understanding of user research, design systems, and visual storytelling. I collaborate closely with developers and stakeholders to ensure designs are pixel-perfect, scalable, and centered around real user needs.",
 }
@@ -129,6 +130,18 @@ export const projects: Project[] = [
       'Designed the admin back office for managing listings, users, and platform content.',
     ],
     technologies: ['Figma', 'Map-based UX', 'Listing Wizard', 'Admin Dashboard'],
+  },
+  {
+    title: 'Personal Portfolio Website',
+    company: 'Personal Project',
+    period: '2026',
+    liveUrl: 'https://umama-designer.vercel.app',
+    description: [
+      'Designed and built this portfolio to showcase my UI/UX work, experience, and case studies in one place.',
+      'Created a dark, gradient-rich visual style with smooth motion and a fully responsive layout.',
+      'Developed with Next.js, TypeScript, Tailwind CSS, and Framer Motion, and deployed on Vercel.',
+    ],
+    technologies: ['Next.js', 'Tailwind CSS', 'Framer Motion', 'UI Design'],
   },
 ]
 

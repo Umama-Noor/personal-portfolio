@@ -5,6 +5,7 @@ import {
   Download,
   Mail,
   Linkedin,
+  Github,
   Dribbble,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -392,6 +393,11 @@ export default function Hero() {
                 icon: Linkedin,
                 href: personalInfo.linkedin,
                 label: "LinkedIn",
+              },
+              {
+                icon: Github,
+                href: personalInfo.github,
+                label: "GitHub",
               },
             ].map((social, index) => (
               <motion.a

@@ -2,7 +2,7 @@
 
 import { motion, useInView } from 'framer-motion'
 import { useRef, useState } from 'react'
-import { Mail, Phone, MapPin, Send, Dribbble, Linkedin, Loader2, MessageSquare, Sparkles } from 'lucide-react'
+import { Mail, Phone, MapPin, Send, Dribbble, Linkedin, Github, Loader2, MessageSquare, Sparkles } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { personalInfo } from '@/lib/data'
 
@@ -156,6 +156,7 @@ export default function Contact() {
                   {[
                     { icon: Dribbble, href: personalInfo.behance, label: 'Behance' },
                     { icon: Linkedin, href: personalInfo.linkedin, label: 'LinkedIn' },
+                    { icon: Github, href: personalInfo.github, label: 'GitHub' },
                   ].map((social) => (
                     <motion.a
                       key={social.label}
