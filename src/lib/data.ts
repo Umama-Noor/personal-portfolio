@@ -6,8 +6,8 @@ export const personalInfo: PersonalInfo = {
   location: 'Gulberg Green, Islamabad, Pakistan',
   email: 'umamaali308@gmail.com',
   phone: '+92 342 9631035',
-  behance: 'https://behance.net/umamanoor',
-  linkedin: 'https://linkedin.com/in/umama-noor',
+  behance: 'https://behance.net/umamanoor80',
+  linkedin: 'https://linkedin.com/in/umama-designer',
   github: 'https://github.com/Umama-Noor',
   summary:
     "UI/UX Designer with 3+ years of experience crafting user-friendly websites and apps across Metaverse, agriculture, real estate, healthcare, and telecommunications. I turn complex ideas into intuitive, delightful experiences using Figma, Adobe XD, and a deep understanding of user research, design systems, and visual storytelling. I collaborate closely with developers and stakeholders to ensure designs are pixel-perfect, scalable, and centered around real user needs.",
